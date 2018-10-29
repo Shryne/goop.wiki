@@ -1,0 +1,4 @@
+1) This project is mostly built with the rules of this site in mind: [https://www.elegantobjects.org/](https://www.elegantobjects.org/)  
+2) Many classes and methods have a **non-java-doc comment** that describes **why something was done this way**. This is only the case if it's not described here. If you find something without a reason behind it and if you think it isn't obvious then feel free to submit an issue for it.  
+3) This project has certain **defaults** like 2d coordinates. These defaults are not part of the name to shorten the code. Example: Instead of CartesianPosition2D it's just Position.  
+4) **Default methods**: Some interfaces like Area have default methods to offer a more convenient way of using the implementations. Personally, I don't like this solution, because they can be overriden, but I dislike the alternatives even more so I used this way. Additionally, I use final on all classes that implement them, to prohibit overridding them.  
